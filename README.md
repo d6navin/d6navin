@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**d6navin/d6navin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an 18 year old developer focused on building Discord bots, tools, and web applications.
 
-Here are some ideas to get you started:
+- 🔭 Working on **Vain** and **Seize**
+- 💻 Building with Python and modern web technologies
+- ⚡ Interested in automation, backend development, and bot infrastructure
+- 🚀 Always building something new.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+- **[Vain](https://github.com/VainServices/aevor)** — A feature-rich Discord bot with a focus on moderation, utility, and server management.
+- **[Seize](https://github.com/wraithbot/wraith)** — An all-in-one Discord bot with 1,300+ commands and a fully functional dashboard.
+
+---
+
+<sub>Building, breaking, and improving things.</sub>
