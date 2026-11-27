@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="banner for github">
+</p>
+
 ## Hey there 👋
 
 i'm an 18 year old developer focused on building Discord bots, tools, and web applications.
@@ -11,7 +15,7 @@ i'm studying for my B.A in Accounting with a concentration in managerial account
 
 <sub>Currently running with about 1.2 million users.</sub>
 
-- **[Seize](https://github.com/wraithbot/wraith)** — An all-in-one Discord bot with 1,400+ commands and a fully functional dashboard for ease of access.
+- **[Seize](https://github.com/wraithbot/wraith)** - An all-in-one Discord bot with 1,400+ commands and a fully functional dashboard for ease of access.
 
 <sub>Amassed over 1.7 million users.</sub>
 
