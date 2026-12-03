@@ -13,7 +13,7 @@ i'm studying for my B.A in Accounting with a concentration in managerial account
 ## Projects
 - **[Vain](https://github.com/VainServices/aevor)** - A feature-rich Discord bot with a focus on moderation, utility, and server management
 
-<sub>Currently running with about 1.2 million users.</sub>
+<sub>Currently running with about 630,000+ users.</sub>
 
 - **[Seize](https://github.com/wraithbot/wraith)** - An all-in-one Discord bot with 1,400+ commands and a fully functional dashboard for ease of access.
 
